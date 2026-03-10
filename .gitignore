@@ -1,0 +1,17 @@
+# 1. Initialisez git
+git init
+
+# 2. Ajoutez tous les fichiers
+git add .
+
+# 3. Commitez
+git commit -m "Initial commit - Oracl platform"
+
+# 4. Créez la branche main
+git branch -M main
+
+# 5. Ajoutez votre dépôt distant (remplacez par votre URL GitHub)
+git remote add origin https://github.com/VOTRE_USERNAME/VOTRE_REPO.git
+
+# 6. Poussez
+git push -u origin main
